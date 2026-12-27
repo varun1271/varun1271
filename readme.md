@@ -7,4 +7,4 @@ Live Platforms
 - **[VAB-CODE](https://vab-code.in)** — In-browser WebAssembly code compiler & automated lab record generator ([Founder Page](https://vab-code.in))
 
 🔗 Connect
-LinkedIn](https://www.linkedin.com/in/yeduguri-varun-kumar-reddy-45a808384/)
+[LinkedIn](https://www.linkedin.com/in/yeduguri-varun-kumar-reddy-45a808384/)
